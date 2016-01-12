@@ -1,5 +1,3 @@
-# Dojo 1 Type Classes
-
 To type Dojo 1 type classes, there are two different interfaces that need to be typed.
 
 Let's assume the source code uses `dojo/_base/declare` and the following is specified
