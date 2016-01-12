@@ -1,1 +1,1 @@
-Welcome to the typings wiki!
+Welcome to the dojo1-typings wiki!
