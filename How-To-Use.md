@@ -33,21 +33,34 @@ will need to add the appropriate version of Dojo/Dijit/DojoX to your `files` pro
 
 ```json
 {
-    "version": "1.7.0",
     "compilerOptions": {
         "target": "es5",
         "module": "amd",
-        "moduleResolution": "classic"
+        "moduleResolution": "node"
     },
-    "files": [
-        "./src/main.ts",
-        "./node_modules/dojo-typings/dojo/1.11/index.d.ts",
+    "include": [
+        "./src/**/*.ts",
         "./node_modules/dojo-typings/dojo/1.11/modules.d.ts",
-        "./node_modules/dojo-typings/dijit/1.11/index.d.ts",
         "./node_modules/dojo-typings/dijit/1.11/modules.d.ts",
-        "./node_modules/dojo-typings/dojox/1.11/index.d.ts",
         "./node_modules/dojo-typings/dojox/1.11/modules.d.ts"
     ]
+}
+```
+
+If you are specifying `lib` in the `tsconfig.json` you also need to include `scripthost`, which brings in a few specific typings that are used by some legacy parts of Dojo 1:
+
+```json
+{
+    "compilerOptions": {
+        "target": "es5",
+        "module": "umd",
+        "moduleResolution": "node",
+        "lib": [
+            "dom",
+            "es5",
+            "scripthost"
+        ]
+    }
 }
 ```
 
